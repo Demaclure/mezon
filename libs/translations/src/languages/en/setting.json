@@ -169,6 +169,7 @@
 	"chat": {
 		"quickReplies": "Quick replies",
 		"quickRepliesDescription": "Show quick reply chips based on the last message in the channel.",
+		"quickRepliesToolbar": "Suggested replies",
 		"quickReaction": "Quick reaction",
 		"quickReactionDescription": "Shows next to a message when you hover over it. Press and hold an emoji next to a message or in its toolbar to open this setting.",
 		"quickReactionChange": "Change",

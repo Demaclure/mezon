@@ -169,6 +169,7 @@
 	"chat": {
 		"quickReplies": "Snabbsvar",
 		"quickRepliesDescription": "Visa förslag på snabbsvar baserade på det senaste meddelandet i kanalen.",
+		"quickRepliesToolbar": "Föreslagna svar",
 		"quickReaction": "Snabbreaktion",
 		"quickReactionDescription": "Visas bredvid ett meddelande när du för musen över det. Håll in en emoji bredvid ett meddelande eller i dess verktygsfält för att öppna den här inställningen.",
 		"quickReactionChange": "Ändra",

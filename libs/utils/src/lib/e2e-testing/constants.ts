@@ -764,6 +764,10 @@ export const DATA_E2E_IDENTIFIER = {
 				no_permission: ''
 			}
 		},
+		quick_reply: {
+			toolbar: '',
+			chip: ''
+		},
 		direct_message: {
 			header: {
 				left_container: {

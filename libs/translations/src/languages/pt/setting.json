@@ -169,6 +169,7 @@
 	"chat": {
 		"quickReplies": "Respostas rápidas",
 		"quickRepliesDescription": "Mostrar sugestões de respostas rápidas com base na mensagem mais recente do canal.",
+		"quickRepliesToolbar": "Respostas sugeridas",
 		"quickReaction": "Reação rápida",
 		"quickReactionDescription": "Aparece ao lado da mensagem ao passar o cursor. Mantenha pressionado um emoji ao lado de uma mensagem ou na barra de ferramentas dela para abrir esta configuração.",
 		"quickReactionChange": "Alterar",

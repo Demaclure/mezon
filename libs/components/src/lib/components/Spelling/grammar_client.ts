@@ -9,10 +9,15 @@ const MODEL_URL = process.env.NX_MODEL_ONNX;
 
 let client: MezonGrammarClient | null = null;
 let loadingPromise: Promise<MezonGrammarClient> | null = null;
+let loadFailed = false;
 
 export const getGrammarClient = async (): Promise<MezonGrammarClient> => {
 	if (client) {
 		return client;
+	}
+
+	if (loadFailed) {
+		throw new Error('Intent model is unavailable');
 	}
 
 	if (loadingPromise) {
@@ -43,6 +48,7 @@ export const getGrammarClient = async (): Promise<MezonGrammarClient> => {
 		return await loadingPromise;
 	} catch (error) {
 		loadingPromise = null;
+		loadFailed = true;
 		throw error;
 	}
 };

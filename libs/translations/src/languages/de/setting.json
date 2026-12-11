@@ -169,6 +169,7 @@
 	"chat": {
 		"quickReplies": "Schnellantworten",
 		"quickRepliesDescription": "Schnellantwortvorschläge basierend auf der letzten Nachricht im Kanal anzeigen.",
+		"quickRepliesToolbar": "Vorgeschlagene Antworten",
 		"quickReaction": "Schnellreaktion",
 		"quickReactionDescription": "Wird neben einer Nachricht angezeigt, wenn du mit der Maus darüberfährst. Halte ein Emoji neben einer Nachricht oder in ihrer Symbolleiste gedrückt, um diese Einstellung zu öffnen.",
 		"quickReactionChange": "Ändern",
